@@ -2,11 +2,11 @@
 
 [Panoramica](Italiano) · [English](Settings)
 
-Apri **Plugins → NppTranslate → Impostazioni…**.
+Apri **Plugins → NppTranslator → Impostazioni…**.
 
 Il file è:
 
-`%APPDATA%\Notepad++\plugins\config\NppTranslate.ini`
+`%APPDATA%\Notepad++\plugins\config\NppTranslator.ini`
 
 ```ini
 [Translate]

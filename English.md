@@ -2,9 +2,9 @@
 
 [Home](Home) · [Italiano](Italiano)
 
-NppTranslate works on the text you select in Notepad++. If nothing is selected, it uses the current line. Several selections are replaced together, and that change is **one undo**.
+NppTranslator works on the text you select in Notepad++. If nothing is selected, it uses the current line. Several selections are replaced together, and that change is **one undo**.
 
-Open it from **Plugins → NppTranslate**.
+Open it from **Plugins → NppTranslator**.
 
 | Menu item | What it does |
 |-----------|----------------|

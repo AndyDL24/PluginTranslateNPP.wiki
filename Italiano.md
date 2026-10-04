@@ -2,9 +2,9 @@
 
 [Home](Home) · [English](English)
 
-NppTranslate traduce il testo selezionato in Notepad++. Se non c’è una selezione, usa la riga del cursore. Più selezioni vengono sostituite insieme, e la modifica è **un solo undo**.
+NppTranslator traduce il testo selezionato in Notepad++. Se non c’è una selezione, usa la riga del cursore. Più selezioni vengono sostituite insieme, e la modifica è **un solo undo**.
 
-Si apre da **Plugins → NppTranslate**.
+Si apre da **Plugins → NppTranslator**.
 
 | Voce di menu | Cosa fa |
 |--------------|---------|

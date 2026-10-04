@@ -1,4 +1,4 @@
-**NppTranslate**
+**NppTranslator**
 
 [Home](Home)
 
