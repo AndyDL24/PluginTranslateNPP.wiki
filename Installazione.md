@@ -2,11 +2,14 @@
 
 [Panoramica](Italiano) · [English](Installation)
 
-NppTranslator è un plugin x64. Serve Notepad++ a 64 bit.
+NppTranslator è compilato per x86, x64 e ARM64. Usa lo zip dell’edizione di Notepad++ che hai installato.
 
 ## Da una release
 
-1. Scarica `NppTranslator_1.0.0_x64.zip` dalle [release](https://github.com/AndyDL24/PluginTranslateNPP/releases).
+1. Scarica lo zip corrispondente dalle [release](https://github.com/AndyDL24/PluginTranslateNPP/releases):
+   - `NppTranslator_1.0.0_x64.zip` per Notepad++ a 64 bit
+   - `NppTranslator_1.0.0_Win32.zip` per Notepad++ a 32 bit
+   - `NppTranslator_1.0.0_ARM64.zip` per Notepad++ ARM64
 2. Chiudi Notepad++.
 3. Lo zip contiene `NppTranslator.dll` al primo livello. Copia quel file in una cartella nuova:
    - `C:\Program Files\Notepad++\plugins\NppTranslator\`

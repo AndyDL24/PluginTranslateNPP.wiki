@@ -1,6 +1,6 @@
 # NppTranslator
 
-Notepad++ plugin (x64) that translates selected text, including several selections at once, with Google Free or DeepL.
+Notepad++ plugin (x86, x64, and ARM64) that translates selected text, including several selections at once, with Google Free or DeepL.
 
 Created by **AndyD**.
 
